@@ -18,5 +18,10 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-## 3. Inicialize as variaveis de ambiente:
+## 3. Importe o dataset:
+```sh
+python load_dataset.py
+```
+
+## 4. Inicialize as variaveis de ambiente:
 Crie um arquivo `.env` com base no exemplo fornescido em `.env.example`
