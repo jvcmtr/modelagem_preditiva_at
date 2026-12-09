@@ -30,7 +30,7 @@ O codigo relativo a cada exercicio pode ser encontrado nos arquivos descritos no
 | Exercicio | Arquivo(s) | 
 | --- | --- | 
 | 1 | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) |
-| 2 | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) | 
+| 2 | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb), [`pipeline_class_churn.py`](/pipeline_class_churn.py) | 
 | 3 | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) | 
 | 4 | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) | 
 | 5 | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) | 
