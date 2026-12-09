@@ -6,3 +6,4 @@ scikit-learn
 openai-agents
 joblib
 kagglehub
+python-dotenv

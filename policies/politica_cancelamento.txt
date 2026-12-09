@@ -1,0 +1,7 @@
+1. Canais: o cancelamento pode ser pedido pelo app, pelo site ou pela central de atendimento. O cliente recebe um protocolo na hora.
+2. Contrato mensal (Month-to-month): pode ser cancelado a qualquer momento, sem multa.
+3. Contratos anual (One year) e bienal (Two year): o cancelamento antes do fim do prazo gera multa de 20% sobre o valor das mensalidades restantes.
+4. Arrependimento: quem cancelar em até 7 dias após a contratação não paga multa, seja qual for o tipo de contrato.
+5. Vigência e cobrança: o cancelamento vale no fim do ciclo de faturamento em curso. Não há reembolso proporcional da mensalidade vigente, e o débito automático é encerrado junto com o contrato.
+6. Retenção: antes de concluir o pedido, o atendente pode oferecer desconto de até 20% por 3 meses ou a migração para outro tipo de contrato. O cliente não é obrigado a aceitar.
+7. Débitos pendentes: não impedem o cancelamento, mas continuam devidos.

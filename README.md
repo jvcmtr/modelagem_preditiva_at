@@ -35,4 +35,8 @@ O codigo relativo a cada exercicio pode ser encontrado nos arquivos descritos no
 | 4 | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) | 
 | 5 | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) | 
 | 6 | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) | 
-| 7 |  | 
+| 7 | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) | 
+| 8 | [`relatorio.pdf`](/relatorio.pdf) |
+| 8 | [`config_agente.py`](/config_agente.py) | 
+
+Além dos arquivos acima, evidencias de execução podem ser encontradas em [`/evidencias`](/evidencias) 
