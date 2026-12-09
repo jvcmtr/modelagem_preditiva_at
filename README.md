@@ -35,4 +35,4 @@ O codigo relativo a cada exercicio pode ser encontrado nos arquivos descritos no
 | 4 | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) | 
 | 5 | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) | 
 | 6 | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) | 
-| 7 | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) | 
+| 7 |  | 
