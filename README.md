@@ -8,7 +8,7 @@ Professor Marcelo Garcia
 ---
 
 ### Apresentação do trabalho:
-> LINK
+> https://drive.google.com/file/d/1YRpitUbJPTlwVeo6LlRJur1wzVYfnL1r/view?usp=sharing
 
 ### Repositorio do github:
 > https://github.com/jvcmtr/modelagem_preditiva_at
