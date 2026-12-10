@@ -19,8 +19,7 @@ Professor Marcelo Garcia
 Os dados usados em todo o Assessment vêm do dataset "Telco Customer Churn", disponível publicamente no Kaggle em https://www.kaggle.com/datasets/blastchar/telco-customer-churn.
 
 ### Executando o projeto
-Siga os passos definidos em `setup.md` para garantir que o ambiente de execução do projeto está adequado. 
-
+Para executar os arquivos do projeto é nescessario o carregamento do dataset e configuração das variaveis de ambiente, além da instalação das dependencias. Siga os passos definidos em [`setup.md`](/setup.md) para garantir que o ambiente de execução do projeto está adequado. 
 
 ---
 
@@ -37,6 +36,8 @@ O codigo relativo a cada exercicio pode ser encontrado nos arquivos descritos no
 | 6 | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) | 
 | 7 | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) | 
 | 8 | [`relatorio.pdf`](/relatorio.pdf) |
-| 8 | [`config_agente.py`](/config_agente.py) | 
+| 9 | [`relatorio.pdf`](/relatorio.pdf), [`config_agente.py`](/config_agente.py) | 
+| 10 | [`relatorio.pdf`](/relatorio.pdf), [`saida_estruturada_assincrona.py`](/saida_estruturada_assincrona.py) | 
+| 11 | [`relatorio.pdf`](/relatorio.pdf), [`tool_campos_entrada.py`](/tool_campos_entrada.py) | 
 
-Além dos arquivos acima, evidencias de execução podem ser encontradas em [`/evidencias`](/evidencias) 
+**Além dos arquivos acima, evidencias de execução podem ser encontradas em [`/evidencias`](/evidencias)**

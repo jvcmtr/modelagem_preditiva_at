@@ -1,10 +1,9 @@
 import os
-from dotenv import load_dotenv
 from pathlib import Path
 
-
-
+from dotenv import load_dotenv
 load_dotenv()
+
 
 # POLITICAS
 PATH_POLITICA_CANCELAMENTO = Path("./policies/politica_cancelamento.txt")
@@ -20,4 +19,15 @@ GEMINI_TARGET_MODEL = "gemini-3.5-flash-lite"
 # DADOS E PERSISTENCIA
 DATA_DIR = Path("./data/")
 os.makedirs(DATA_DIR, exist_ok=True)
-CONVERSATION_DB_PATH = DATA_DIR / f"conversation.db"
+
+MODELS_DIR = Path("./models/")
+os.makedirs(MODELS_DIR, exist_ok=True)
+
+DATASET_FILE_PATH = DATA_DIR / "WA_Fn-UseC_-Telco-Customer-Churn.csv"
+CONVERSATION_DB_PATH = DATA_DIR / "conversation.db"
+PIPELINE_PATH = MODELS_DIR / "pipeline.joblib"
+
+
+# FAST API CONFIG
+API_HOST = os.getenv("API_HOST", "localhost")
+API_PORT = os.getenv("API_PORT", "8000")

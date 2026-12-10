@@ -10,6 +10,7 @@ from sklearn.model_selection import train_test_split, GridSearchCV, StratifiedKF
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
+# Não le as variaveis de contants.py para poder mmanter o script independente
 DATASET_FILE = "./data/WA_Fn-UseC_-Telco-Customer-Churn.csv"
 MODELS_SAVE_FILE = "./models/pipeline.joblib"
 
@@ -137,6 +138,7 @@ def main():
 
     score = test_model(model, x_test, y_test)
     save_model(model)
+    return model
     
 
 if __name__ == "__main__":
