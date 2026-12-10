@@ -7,3 +7,4 @@ openai-agents
 joblib
 kagglehub
 python-dotenv
+fastapi

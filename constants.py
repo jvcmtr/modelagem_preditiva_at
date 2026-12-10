@@ -30,4 +30,4 @@ PIPELINE_PATH = MODELS_DIR / "pipeline.joblib"
 
 # FAST API CONFIG
 API_HOST = os.getenv("API_HOST", "localhost")
-API_PORT = os.getenv("API_PORT", "8000")
+API_PORT = int(os.getenv("API_PORT", 8000))

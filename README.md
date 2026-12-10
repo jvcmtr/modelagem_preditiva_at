@@ -28,16 +28,17 @@ O codigo relativo a cada exercicio pode ser encontrado nos arquivos descritos no
 
 | Exercicio | Arquivo(s) | 
 | --- | --- | 
-| 1 | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) |
-| 2 | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb), [`pipeline_class_churn.py`](/pipeline_class_churn.py) | 
-| 3 | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) | 
-| 4 | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) | 
-| 5 | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) | 
-| 6 | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) | 
-| 7 | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) | 
-| 8 | [`relatorio.pdf`](/relatorio.pdf) |
-| 9 | [`relatorio.pdf`](/relatorio.pdf), [`config_agente.py`](/config_agente.py) | 
+| 1  | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) |
+| 2  | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb), [`pipeline_class_churn.py`](/pipeline_class_churn.py) | 
+| 3  | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) | 
+| 4  | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) | 
+| 5  | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) | 
+| 6  | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) | 
+| 7  | [`modelagem_churn.ipynb`](/modelagem_churn.ipynb) | 
+| 8  | [`relatorio.pdf`](/relatorio.pdf) |
+| 9  | [`relatorio.pdf`](/relatorio.pdf), [`config_agente.py`](/config_agente.py) | 
 | 10 | [`relatorio.pdf`](/relatorio.pdf), [`saida_estruturada_assincrona.py`](/saida_estruturada_assincrona.py) | 
 | 11 | [`relatorio.pdf`](/relatorio.pdf), [`tool_campos_entrada.py`](/tool_campos_entrada.py) | 
+| 11 | [`relatorio.pdf`](/relatorio.pdf), [`agente_api.py`](/agente_api.py), [`api_http.py`](/api_http.py) | 
 
 **Além dos arquivos acima, evidencias de execução podem ser encontradas em [`/evidencias`](/evidencias)**
