@@ -21,7 +21,7 @@ agent_contexto = Agent(
     output_type=RespostaCancelamento,
 )
 
-async def ask_with_context(question: str, session_key: str | None = None, verbose: bool = False) -> RespostaCancelamento:
+async def ask_with_context(question: str, session_key: str | None = None, verbose: bool = False, agent=agent_contexto) -> RespostaCancelamento:
 
     # Classifica o contexto da mensagem
     topicos = await classify_topics(question)
@@ -41,7 +41,7 @@ async def ask_with_context(question: str, session_key: str | None = None, verbos
     full_question = context + "\n-----------\nNOVA PERGUNTA:\n" + question 
 
     # Consulta o agente      (passamos None para a session key pois já estamos persistindo em outro banco)
-    response = await ask(full_question, session_key=None, verbose=verbose, agent=agent_contexto)
+    response = await ask(full_question, session_key=None, verbose=verbose, agent=agent)
 
     # Salva interação no banco
     db.save_exchange(TrocaDeMensagens(

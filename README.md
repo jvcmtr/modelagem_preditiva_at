@@ -39,6 +39,8 @@ O codigo relativo a cada exercicio pode ser encontrado nos arquivos descritos no
 | 9  | [`relatorio.pdf`](/relatorio.pdf), [`config_agente.py`](/config_agente.py) | 
 | 10 | [`relatorio.pdf`](/relatorio.pdf), [`saida_estruturada_assincrona.py`](/saida_estruturada_assincrona.py) | 
 | 11 | [`relatorio.pdf`](/relatorio.pdf), [`tool_campos_entrada.py`](/tool_campos_entrada.py) | 
-| 11 | [`relatorio.pdf`](/relatorio.pdf), [`agente_api.py`](/agente_api.py), [`api_http.py`](/api_http.py) | 
+| 12 | [`relatorio.pdf`](/relatorio.pdf), [`agente_api.py`](/agente_api.py), [`api_http.py`](/api_http.py) | 
+| 13 | [`relatorio.pdf`](/relatorio.pdf), [`memoria.py`](/memoria.py), [`context_db.py`](/context_db.py), [`topics_classifier.py`](/topics_classifier.py) | 
+| 14 | [`relatorio.pdf`](/relatorio.pdf), [`sistema_agente_churn.py`](/sistema_agente_churn.py) | 
 
 **Além dos arquivos acima, evidencias de execução podem ser encontradas em [`/evidencias`](/evidencias)**
