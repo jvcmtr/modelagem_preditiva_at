@@ -9,6 +9,9 @@ class RespostaCancelamento(BaseModel):
     is_pergunta_recorrente: bool
     fontes_utilizadas: list[str]
 
+    def __str__(self):
+        return self.resposta
+
 typed_agent = Agent(
     name="TeleConnectChurnAgent_ex10",
     instructions=MODEL_INSTRUCTION,
@@ -31,7 +34,6 @@ async def main():
     resultados = await asyncio.gather(*(ask_structured(q) for q in perguntas))
     for r in resultados:
         print(r.model_dump_json(indent=2))
-
 
 if __name__ == "__main__":
     asyncio.run(main())

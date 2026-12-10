@@ -24,7 +24,8 @@ MODELS_DIR = Path("./models/")
 os.makedirs(MODELS_DIR, exist_ok=True)
 
 DATASET_FILE_PATH = DATA_DIR / "WA_Fn-UseC_-Telco-Customer-Churn.csv"
-CONVERSATION_DB_PATH = DATA_DIR / "conversation.db"
+CONVERSATION_DB_PATH = DATA_DIR / "conversation.db"     # Banco utilizado para sessoes simples (ex9)
+CONTEXT_DB_PATH = DATA_DIR / "conversation-context.db"  # Banco utilizado para contextualizar mensagens (ex13)
 PIPELINE_PATH = MODELS_DIR / "pipeline.joblib"
 
 
